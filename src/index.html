@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/web3@1.8.2/dist/web3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📝Task Manager</h1>
+      <p class="subtitle">Organize your tasks on the blockchain ✨</p>
+    </header>
+
+    <!-- Wallet Info -->
+    <div id="walletInfoContainer">
+      <button id="connectWallet" class="btn primary">Connect MetaMask 🔑</button>
+      <div id="walletInfo" class="hidden">
+        <p>💳 Wallet: <span id="walletAddress"></span></p>
+        <p>🌐 Network: <span id="networkInfo"></span></p>
+        <p>🏛 Contract: <span id="contractAddress"></span></p>
+        <p>👑 Owner: <span id="contractOwner">---</span></p>
+        <p>📌 Total Tasks: <span id="taskCount">0</span></p>
+      </div>
+    </div>
+
+    <!-- Task Input -->
+    <div class="task-input-container">
+      <input type="text" id="taskInput" placeholder="Add a task here... " />
+      <button id="addTask" class="btn primary" disabled>➕ Add Task</button>
+    </div>
+
+    <!-- Task List -->
+    <div class="task-list-container">
+      <h2>📋 Tasks</h2>
+      <div id="tasksList" class="tasks"></div>
+    </div>
+
+    <!-- Transaction Log -->
+    <div class="transaction-log-container">
+      <h2>🧾 Recent Transactions</h2>
+      <ul id="transactionList"></ul>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

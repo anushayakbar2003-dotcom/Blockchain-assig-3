@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "truffle": "^5.11.5",
+    "web3": "^4.16.0"
+  },
+  "name": "task-manager-dapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "2_deploy_taskmanager.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

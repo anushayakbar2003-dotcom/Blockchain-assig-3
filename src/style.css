@@ -1,0 +1,206 @@
+/* Reset & Fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  cursor: url('https://i.ibb.co/5RZBx2t/cursor.png'), auto;
+  transition: all 0.3s ease;
+}
+
+/* Body & Background */
+body {
+  background: linear-gradient(135deg, #1e1b2f, #6b5b95);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 10px;
+  color: #f0f0f0;
+  overflow-x: hidden;
+}
+
+/* Container */
+.container {
+  background: rgba(30, 20, 40, 0.95);
+  width: 100%;
+  max-width: 700px;
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+  backdrop-filter: blur(6px);
+  animation: fadeIn 1s ease forwards;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+header h1 {
+  font-size: 2.5rem;
+  color: #d9b3ff;
+  text-shadow: 1px 1px 8px #000;
+  margin-bottom: 8px;
+  animation: slideDown 1s ease forwards;
+}
+header .subtitle {
+  font-size: 1.1rem;
+  color: #f0f0f0;
+  opacity: 0.8;
+}
+
+/* Wallet Info */
+#walletInfoContainer {
+  text-align: center;
+  margin-bottom: 25px;
+}
+#connectWallet {
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #cba3ff, #a385f9);
+  color: #fff;
+  border: none;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+#connectWallet:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+}
+#walletInfo p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+/* Buttons */
+.btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.btn.primary {
+  background: linear-gradient(135deg, #cba3ff, #a385f9);
+  color: #fff;
+  padding: 8px 18px;
+}
+.btn.primary:hover {
+  background: linear-gradient(135deg, #a385f9, #8a65e5);
+}
+.btn.success {
+  background: #9bffb3;
+  color: #2a8c5b;
+  padding: 5px 10px;
+  font-size: 0.9rem;
+}
+.btn.success:hover { background: #7fe89b; }
+.btn.danger {
+  background: #ff8caa;
+  color: #721c27;
+  padding: 5px 10px;
+  font-size: 0.9rem;
+}
+.btn.danger:hover { background: #ff6680; }
+
+/* Task Input */
+.task-input-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+.task-input-container input {
+  flex: 1;
+  padding: 12px 18px;
+  font-size: 1rem;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+}
+.task-input-container input::placeholder {
+  color: #d1b3ff;
+  font-style: italic;
+}
+.task-input-container input:focus {
+  background: rgba(255,255,255,0.2);
+  box-shadow: 0 0 15px #d9b3ff;
+}
+
+/* Task List */
+.task-list-container h2 {
+  margin-bottom: 12px;
+  color: #d9b3ff;
+  text-shadow: 1px 1px 5px #000;
+}
+.tasks .task-item {
+  background: rgba(255,255,255,0.05);
+  padding: 14px 18px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.5s forwards;
+}
+.tasks .task-item.completed {
+  background: rgba(155,255,179,0.15);
+  color: #2a8c5b;
+  text-decoration: line-through;
+}
+
+/* Task Actions */
+.task-actions button {
+  margin-left: 5px;
+}
+
+/* Transaction Log */
+.transaction-log-container h2 {
+  margin-bottom: 10px;
+  color: #d9b3ff;
+  text-shadow: 1px 1px 5px #000;
+}
+.transaction-log-container ul {
+  list-style: none;
+  max-height: 180px;
+  overflow-y: auto;
+  padding-left: 10px;
+  background: rgba(0,0,0,0.1);
+  border-radius: 15px;
+}
+.transaction-log-container li {
+  padding: 6px 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.9rem;
+  color: #fff;
+}
+
+/* Scrollbar */
+.tasks::-webkit-scrollbar,
+.transaction-log-container ul::-webkit-scrollbar {
+  width: 6px;
+}
+.tasks::-webkit-scrollbar-thumb,
+.transaction-log-container ul::-webkit-scrollbar-thumb {
+  background: #d9b3ff;
+  border-radius: 3px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+@keyframes fadeInUp {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+@keyframes slideDown {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
